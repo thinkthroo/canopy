@@ -1,3 +1,4 @@
+import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
 export default function Home() {
@@ -41,21 +42,24 @@ export default function Home() {
         <div>
           <h1 className="text-2xl font-bold mb-2">Canopy</h1>
           <p className="text-gray-600">
-            we will build an application applying patterns, inspired by the open source projects.
+            Canopy demonstrates best practices, inspired by LobeChat codebase architecture.
           </p> 
         </div>
         <div>
-          <button className="bg-white border border-gray-300 text-gray-900 px-6 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors">
+          {/* <button className="bg-white border border-gray-300 text-gray-900 px-6 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors">
             View Demo
-          </button>
+          </button> */}
+          <Button variant="default">
+            View Demo
+          </Button>
         </div>
       </div>
 
-      {/* Screenshot Section */}
+      {/* TODO: Update Screenshot Section */}
       <div className="max-w-3xl mx-auto px-6">
         <div className="rounded-xl overflow-hidden">
           <img 
-            src="/build.svg" 
+            src="/canopy.png" 
             alt="SaaS Starter" 
             className="w-full h-auto"
           />
@@ -69,8 +73,8 @@ export default function Home() {
           <div className="flex-1 prose prose-gray max-w-none">
             <p className="text-gray-700 mb-8">
               <strong>Demo:</strong>{" "}
-              <a href="https://next-saas-start.vercel.app/" className="text-blue-600 hover:underline">
-                https://next-saas-start.vercel.app/
+              <a href="https://canopy.thinkthroo.com/" className="text-blue-600 hover:underline">
+                https://canopy.thinkthroo.com/
               </a>
             </p>
 
