@@ -1,0 +1,1 @@
+export const OG_URL = 'https://canopy.thinkthroo.com/og-image.png';
